@@ -1,0 +1,361 @@
+.main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.headerZone {
+  width: 100%;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #43B391;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome h2 {
+  color: #099078;
+  font-size: 2.1rem;
+  margin: 0 0 6px 0;
+}
+
+.welcome p {
+  color: #9c6241;
+  font-weight: 500;
+  margin: 0;
+}
+
+.logoutBtn {
+  background-color: #fff1f0;
+  color: #d9383a;
+  border: 1px solid #fca5a5;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background-color: #fee2e2;
+}
+
+.navigation {
+  display: flex;
+  gap: 10px;
+  background-color: #099078;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.navigation button {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.navigation button:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.activeTab {
+  background-color: #ffffff !important;
+  color: #099078 !important;
+}
+
+.section {
+  width: 100%;
+  background-color: #F5EDD7;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 4px 20px rgba(100, 70, 53, 0.05);
+}
+
+.section h2 {
+  color: #099078;
+  margin: 0 0 20px 0;
+  border-left: 5px solid #099078;
+  padding-left: 12px;
+  font-size: 1.5rem;
+}
+
+.tabSubText {
+  color: #9c6241;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.emptyMessage {
+  color: #9c6241;
+  opacity: 0.75;
+  font-style: italic;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.appointmentInfo {
+  font-size: 1.1rem;
+  color: #9c6241;
+  margin-bottom: 15px;
+}
+
+.appointmentInfo span {
+  font-weight: 600;
+  color: #099078;
+}
+
+.rescheduleDetails {
+  margin: 15px 0;
+  background-color: #faf8f5;
+  border: 1px solid rgba(100, 70, 53, 0.1);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.rescheduleDetails summary {
+  font-weight: 600;
+  color: #099078;
+  cursor: pointer;
+  outline: none;
+}
+
+.rescheduleGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.rescheduleGroup input {
+  padding: 8px 12px;
+  border: 1px solid rgba(100, 70, 53, 0.25);
+  border-radius: 4px;
+  color: #9c6241;
+}
+
+.cancelButton {
+  background-color: #fff1f0;
+  color: #d9383a;
+  border: 1px solid #fca5a5;
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cancelButton:hover {
+  background-color: #fee2e2;
+}
+
+.modeToggleContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.toggleBtn, .toggleBtnActive {
+  padding: 10px 18px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid rgba(100, 70, 53, 0.2);
+  transition: all 0.2s;
+}
+
+.toggleBtn {
+  background-color: #ffffff;
+  color: #9c6241;
+}
+
+.toggleBtnActive {
+  background-color: #43B391;
+  color: #ffffff;
+  border-color: #43B391;
+}
+
+.calendarPickerContainer {
+  background-color: #ffffff;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.calendarInputRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.dateBadgeGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dateBadge {
+  background-color: #B9FBE7;
+  color: #099078;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dateBadge button {
+  background: transparent;
+  border: none;
+  color: #099078;
+  font-size: 1.1rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.formContainer {
+  background: #ffffff;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #9c6241;
+}
+
+.input, .select {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(100, 70, 53, 0.25);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #9c6241;
+  background-color: #ffffff;
+  transition: all 0.2s;
+}
+
+.input:focus, .select:focus {
+  outline: none;
+  border-color: #099078;
+  box-shadow: 0 0 0 3px rgba(9, 144, 120, 0.15);
+}
+
+.formRow {
+  display: flex;
+  gap: 15px;
+}
+
+.formRow > div {
+  flex: 1;
+}
+
+.submitButton {
+  background-color: #099078;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitButton:hover {
+  background-color: #077360;
+}
+
+.listGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.locationCard {
+  background-color: #ffffff;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  border-radius: 8px;
+  padding: 16px;
+  color: #9c6241;
+}
+
+.descNode {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.subHeading {
+  margin: 30px 0 15px 0;
+  color: #099078;
+  font-size: 1.25rem;
+}
+
+.badgeWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.specCard {
+  background-color: #ffffff;
+  border: 1px solid rgba(100, 70, 53, 0.15);
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: 600;
+  color: #9c6241;
+}
+
+.specCard button {
+  background-color: #fff1f0;
+  color: #d9383a;
+  border: 1px solid #fca5a5;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addSpecCard {
+  border: 1px dashed #43B391;
+}
+
+.addSpecCard button {
+  background-color: #E8F7F2;
+  color: #099078;
+  border: 1px solid #a3e2cd;
+}

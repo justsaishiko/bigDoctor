@@ -1,0 +1,135 @@
+:root{
+  --color-primary-deep: #099078;  
+  --color-primary-mid: #43B391;    
+  --color-primary-light: #B9FBE7; 
+  --color-bg-warm: #F5EDD7;       
+  --color-text-dark: #644635;      
+  --color-white: #ffffff;          
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#root {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #faf8f5;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.header {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 3px solid var(--color-primary-mid);
+    padding-bottom: 12px;
+}
+
+.header h1 {
+    color: var(--color-primary-deep);
+    font-size: 2.2rem;
+    font-family: sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.buttons {
+    width: 400px;
+    height: 42px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 8px;
+}
+
+.loginButton, .registerButton {
+    width: 50%;
+    height: 100%;
+    background-color: var(--color-bg-warm);
+    font-weight: 700;
+    font-family: sans-serif;
+    border: 1px solid rgba(100, 70, 53, 0.3);
+    color: var(--color-text-dark);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.loginButton:hover, .registerButton:hover {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary-deep);
+    border-color: var(--color-primary-deep);
+}
+
+.registerForm, .loginForm {
+    background-color: var(--color-white);
+    border: 1px solid rgba(100, 70, 53, 0.15);
+    border-radius: 12px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 4px 12px rgba(100, 70, 53, 0.05);
+    display: flex;
+    flex-direction: column;
+    color: var(--color-text-dark);
+    font-family: sans-serif;
+}
+
+.registerForm h2, .loginForm h2 {
+    color: var(--color-primary-deep);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.registerForm label, .loginForm label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+.registerForm input, .loginForm input, .registerForm select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(100, 70, 53, 0.3);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: var(--color-text-dark);
+    background-color: var(--color-white);
+    transition: all 0.2s;
+}
+
+.registerForm input:focus, .loginForm input:focus, .registerForm select:focus {
+    outline: none;
+    border-color: var(--color-primary-deep);
+    box-shadow: 0 0 0 3px rgba(9, 144, 120, 0.15);
+}
+
+.registerForm button[type="submit"], .loginForm button[type="submit"] {
+    background-color: var(--color-primary-deep);
+    color: var(--color-white);
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background-color 0.2s;
+}
+
+.registerForm button[type="submit"]:hover, .loginForm button[type="submit"]:hover {
+    background-color: #077360;
+}
